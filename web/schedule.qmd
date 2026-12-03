@@ -135,7 +135,7 @@ Covers Weeks 1–6: data through inference.
 
 *Thanksgiving Break, Wed Nov 25 – Sun Nov 29: both meetings cancelled.*
 
-### Week 12 — Presenting and interpreting results {#wk12}
+### Week 12 — Wrapping up and what's next {#wk12}
 
 *Seminar Fri Dec 4 — last seminar*
 
