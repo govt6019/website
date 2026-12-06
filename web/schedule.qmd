@@ -142,3 +142,4 @@ Covers Weeks 1–6: data through inference.
 - [Slides (handout)](materials/lectures/slides_w12_handout.pdf)
 - [Robust, clustered and bootstrap standard errors handout](materials/handouts/handout_standard_errors.pdf)
 - [Practice final](materials/discussion_section/practice_final.pdf)
+- [Practice final solutions](materials/homework/practice_final_solutions.pdf)
